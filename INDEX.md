@@ -1,6 +1,6 @@
 # Physics Portfolio Index
 
-Обезличенный каталог работ (RU / EN); полные исходники и отчёты хранятся в приватном архиве.
+Каталог работ (RU / EN); полные исходники и архивы хранятся в приватном репозитории.
 
 ## Labs (`labs/`)
 
@@ -13,6 +13,7 @@
 | Работа | Задача | Языки | Обновлено |
 | :--- | :--- | :--- | :--- |
 | [rf-nanogap-bioparticles-trapping-review](./reviews/rf-nanogap-bioparticles-trapping-review/) | Обзор методов локализации, управления и скрининга биологических объектов с помощью радиочастотного пленения на наногап-электрод... | [RU](./reviews/rf-nanogap-bioparticles-trapping-review/README.md) · [EN](./reviews/rf-nanogap-bioparticles-trapping-review/README.en.md) | 2026-12-24 |
+| [rf-nanogap-trapping-review](./reviews/rf-nanogap-trapping-review/) | Обзор методов радиочастотного пленения, локализации и скрининга биологических объектов с использованием наногап-электродных сис... | [RU](./reviews/rf-nanogap-trapping-review/README.md) · [EN](./reviews/rf-nanogap-trapping-review/README.en.md) | 2026-12-24 |
 
 <!-- PORTFOLIO_INDEX_JSON_START
 {
@@ -28,6 +29,13 @@
     "section": "reviews",
     "slug": "rf-nanogap-bioparticles-trapping-review",
     "summary": "Обзор методов локализации, управления и скрининга биологических объектов с помощью радиочастотного пленения на наногап-электродах. Рассматриваются принципы диэлектрофореза, ловушек Пауля и формирования псевдопотенциала, а также технологии изготовления нанозазоров.",
+    "updated": "2026-12-24"
+  },
+  "reviews/rf-nanogap-trapping-review": {
+    "folder_path": "reviews/rf-nanogap-trapping-review",
+    "section": "reviews",
+    "slug": "rf-nanogap-trapping-review",
+    "summary": "Обзор методов радиочастотного пленения, локализации и скрининга биологических объектов с использованием наногап-электродных систем, диэлектрофореза и принципов ловушек Пауля. Рассмотрены физические основы манипуляции нейтральными и заряженными частицами, а также технологии изготовления нанозазоров.",
     "updated": "2026-12-24"
   }
 }
