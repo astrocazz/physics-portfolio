@@ -6,7 +6,7 @@
 
 | Работа | Задача | Языки | Обновлено |
 | :--- | :--- | :--- | :--- |
-| [air-viscosity-capillary](./labs/air-viscosity-capillary/) | Определение коэффициента динамической вязкости воздуха методом истечения газа из сосуда через тонкий капилляр. Проверка примени... | [RU](./labs/air-viscosity-capillary/README.md) · [EN](./labs/air-viscosity-capillary/README.en.md) | 2026-12-24 |
+| [air-viscosity-capillary](./labs/air-viscosity-capillary/) | Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить примен... | [RU](./labs/air-viscosity-capillary/README.md) · [EN](./labs/air-viscosity-capillary/README.en.md) | 2026-12-26 |
 
 ## Reviews (`reviews/`)
 
@@ -21,8 +21,8 @@
     "folder_path": "labs/air-viscosity-capillary",
     "section": "labs",
     "slug": "air-viscosity-capillary",
-    "summary": "Определение коэффициента динамической вязкости воздуха методом истечения газа из сосуда через тонкий капилляр. Проверка применимости закона ламинарного течения сжимаемого газа путем анализа зависимости избыточного давления от времени.",
-    "updated": "2026-12-24"
+    "summary": "Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить применимость закона ламинарного течения для сжимаемого газа и получить зависимость избыточного давления в сосуде от времени.",
+    "updated": "2026-12-26"
   },
   "reviews/rf-nanogap-bioparticles-trapping-review": {
     "folder_path": "reviews/rf-nanogap-bioparticles-trapping-review",
