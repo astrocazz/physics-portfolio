@@ -8,7 +8,7 @@
 | :--- | :--- | :--- | :--- |
 | [air-viscosity-capillary](./labs/air-viscosity-capillary/) | Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить примен... | [RU](./labs/air-viscosity-capillary/README.md) · [EN](./labs/air-viscosity-capillary/README.en.md) | 2026-12-26 |
 | [air-viscosity-capillary-2-08](./labs/air-viscosity-capillary-2-08/) | Проверить применимость закона ламинарного течения идеального газа по капилляру для воздуха и определить динамическую вязкость в... | [RU](./labs/air-viscosity-capillary-2-08/README.md) · [EN](./labs/air-viscosity-capillary-2-08/README.en.md) | 2026-12-27 |
-| [viscosity-of-air-capillary](./labs/viscosity-of-air-capillary/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его коэффициента динами... | [RU](./labs/viscosity-of-air-capillary/README.md) · [EN](./labs/viscosity-of-air-capillary/README.en.md) | 2026-12-27 |
+| [viscosity-of-air-capillary](./labs/viscosity-of-air-capillary/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его динамической вязкос... | [RU](./labs/viscosity-of-air-capillary/README.md) · [EN](./labs/viscosity-of-air-capillary/README.en.md) | 2026-12-27 |
 
 ## Reviews (`reviews/`)
 
@@ -37,7 +37,7 @@
     "folder_path": "labs/viscosity-of-air-capillary",
     "section": "labs",
     "slug": "viscosity-of-air-capillary",
-    "summary": "Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его коэффициента динамической вязкости при комнатной температуре.",
+    "summary": "Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его динамической вязкости при комнатной температуре.",
     "updated": "2026-12-27"
   },
   "reviews/rf-nanogap-bioparticles-trapping-review": {
