@@ -6,7 +6,7 @@
 
 | Работа | Задача | Языки | Обновлено |
 | :--- | :--- | :--- | :--- |
-| [2-08-viscosity-of-air](./labs/2-08-viscosity-of-air/) | Проверить применимость закона ламинарного течения идеального газа по капилляру для воздуха и определить коэффициент динамическо... | [RU](./labs/2-08-viscosity-of-air/README.md) · [EN](./labs/2-08-viscosity-of-air/README.en.md) | 2026-12-27 |
+| [2-08-viscosity-of-air](./labs/2-08-viscosity-of-air/) | Проверка применимости закона ламинарного течения идеального газа по капилляру (формулы Пуазейля для сжимаемого газа) для воздух... | [RU](./labs/2-08-viscosity-of-air/README.md) · [EN](./labs/2-08-viscosity-of-air/README.en.md) | 2026-12-27 |
 | [air-viscosity-capillary](./labs/air-viscosity-capillary/) | Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить примен... | [RU](./labs/air-viscosity-capillary/README.md) · [EN](./labs/air-viscosity-capillary/README.en.md) | 2026-12-26 |
 | [air-viscosity-capillary-2-08](./labs/air-viscosity-capillary-2-08/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его коэффициента динами... | [RU](./labs/air-viscosity-capillary-2-08/README.md) · [EN](./labs/air-viscosity-capillary-2-08/README.en.md) | 2026-12-27 |
 | [viscosity-of-air-capillary](./labs/viscosity-of-air-capillary/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение коэффициента динамическ... | [RU](./labs/viscosity-of-air-capillary/README.md) · [EN](./labs/viscosity-of-air-capillary/README.en.md) | 2026-12-27 |
@@ -25,7 +25,7 @@
     "folder_path": "labs/2-08-viscosity-of-air",
     "section": "labs",
     "slug": "2-08-viscosity-of-air",
-    "summary": "Проверить применимость закона ламинарного течения идеального газа по капилляру для воздуха и определить коэффициент динамической вязкости воздуха при комнатной температуре.",
+    "summary": "Проверка применимости закона ламинарного течения идеального газа по капилляру (формулы Пуазейля для сжимаемого газа) для воздуха и определение коэффициента динамической вязкости воздуха при комнатной температуре.",
     "updated": "2026-12-27"
   },
   "labs/air-viscosity-capillary": {
