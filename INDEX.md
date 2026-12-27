@@ -7,6 +7,7 @@
 | Работа | Задача | Языки | Обновлено |
 | :--- | :--- | :--- | :--- |
 | [air-viscosity-capillary](./labs/air-viscosity-capillary/) | Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить примен... | [RU](./labs/air-viscosity-capillary/README.md) · [EN](./labs/air-viscosity-capillary/README.en.md) | 2026-12-26 |
+| [air-viscosity-capillary-2-08](./labs/air-viscosity-capillary-2-08/) | Проверить применимость закона ламинарного течения идеального газа по капилляру для воздуха и определить динамическую вязкость в... | [RU](./labs/air-viscosity-capillary-2-08/README.md) · [EN](./labs/air-viscosity-capillary-2-08/README.en.md) | 2026-12-27 |
 
 ## Reviews (`reviews/`)
 
@@ -23,6 +24,13 @@
     "slug": "air-viscosity-capillary",
     "summary": "Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить применимость закона ламинарного течения для сжимаемого газа и получить зависимость избыточного давления в сосуде от времени.",
     "updated": "2026-12-26"
+  },
+  "labs/air-viscosity-capillary-2-08": {
+    "folder_path": "labs/air-viscosity-capillary-2-08",
+    "section": "labs",
+    "slug": "air-viscosity-capillary-2-08",
+    "summary": "Проверить применимость закона ламинарного течения идеального газа по капилляру для воздуха и определить динамическую вязкость воздуха при комнатной температуре.",
+    "updated": "2026-12-27"
   },
   "reviews/rf-nanogap-bioparticles-trapping-review": {
     "folder_path": "reviews/rf-nanogap-bioparticles-trapping-review",
