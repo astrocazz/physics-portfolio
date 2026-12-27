@@ -19,6 +19,7 @@
 | [radiofrequency-trapping-nanogap-electrodes](./reviews/radiofrequency-trapping-nanogap-electrodes/) | Обзор физических принципов радиочастотного пленения, диэлектрофореза и псевдопотенциалов (ловушек Пауля) для локализации, управ... | [RU](./reviews/radiofrequency-trapping-nanogap-electrodes/README.md) · [EN](./reviews/radiofrequency-trapping-nanogap-electrodes/README.en.md) | 2026-12-27 |
 | [rf-nanogap-bioparticles-trapping-review](./reviews/rf-nanogap-bioparticles-trapping-review/) | Обзор методов локализации, управления и скрининга биологических объектов с помощью радиочастотного пленения на наногап-электрод... | [RU](./reviews/rf-nanogap-bioparticles-trapping-review/README.md) · [EN](./reviews/rf-nanogap-bioparticles-trapping-review/README.en.md) | 2026-12-24 |
 | [rf-nanogap-trapping-review](./reviews/rf-nanogap-trapping-review/) | Обзор методов радиочастотного пленения, локализации и скрининга биологических объектов с использованием наногап-электродных сис... | [RU](./reviews/rf-nanogap-trapping-review/README.md) · [EN](./reviews/rf-nanogap-trapping-review/README.en.md) | 2026-12-24 |
+| [rf-trapping-nanogap-electrodes-biomedicine](./reviews/rf-trapping-nanogap-electrodes-biomedicine/) | Обзор методов радиочастотного пленения, диэлектрофореза и использования ловушек Пауля для локализации, управления и скрининга н... | [RU](./reviews/rf-trapping-nanogap-electrodes-biomedicine/README.md) · [EN](./reviews/rf-trapping-nanogap-electrodes-biomedicine/README.en.md) | 2026-12-27 |
 
 <!-- PORTFOLIO_INDEX_JSON_START
 {
@@ -77,6 +78,13 @@
     "slug": "rf-nanogap-trapping-review",
     "summary": "Обзор методов радиочастотного пленения, локализации и скрининга биологических объектов с использованием наногап-электродных систем, диэлектрофореза и принципов ловушек Пауля. Рассмотрены физические основы манипуляции нейтральными и заряженными частицами, а также технологии изготовления нанозазоров.",
     "updated": "2026-12-24"
+  },
+  "reviews/rf-trapping-nanogap-electrodes-biomedicine": {
+    "folder_path": "reviews/rf-trapping-nanogap-electrodes-biomedicine",
+    "section": "reviews",
+    "slug": "rf-trapping-nanogap-electrodes-biomedicine",
+    "summary": "Обзор методов радиочастотного пленения, диэлектрофореза и использования ловушек Пауля для локализации, управления и скрининга наноразмерных биологических объектов с помощью наногап-электродов.",
+    "updated": "2026-12-27"
   }
 }
 PORTFOLIO_INDEX_JSON_END -->
