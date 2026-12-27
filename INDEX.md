@@ -16,6 +16,7 @@
 
 | Работа | Задача | Языки | Обновлено |
 | :--- | :--- | :--- | :--- |
+| [radiofrequency-trapping-nanogap-electrodes](./reviews/radiofrequency-trapping-nanogap-electrodes/) | Обзор физических принципов радиочастотного пленения, диэлектрофореза и псевдопотенциалов (ловушек Пауля) для локализации, управ... | [RU](./reviews/radiofrequency-trapping-nanogap-electrodes/README.md) · [EN](./reviews/radiofrequency-trapping-nanogap-electrodes/README.en.md) | 2026-12-27 |
 | [rf-nanogap-bioparticles-trapping-review](./reviews/rf-nanogap-bioparticles-trapping-review/) | Обзор методов локализации, управления и скрининга биологических объектов с помощью радиочастотного пленения на наногап-электрод... | [RU](./reviews/rf-nanogap-bioparticles-trapping-review/README.md) · [EN](./reviews/rf-nanogap-bioparticles-trapping-review/README.en.md) | 2026-12-24 |
 | [rf-nanogap-trapping-review](./reviews/rf-nanogap-trapping-review/) | Обзор методов радиочастотного пленения, локализации и скрининга биологических объектов с использованием наногап-электродных сис... | [RU](./reviews/rf-nanogap-trapping-review/README.md) · [EN](./reviews/rf-nanogap-trapping-review/README.en.md) | 2026-12-24 |
 
@@ -54,6 +55,13 @@
     "section": "labs",
     "slug": "viscosity-of-air-poiseuille",
     "summary": "Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его динамической вязкости при комнатной температуре.",
+    "updated": "2026-12-27"
+  },
+  "reviews/radiofrequency-trapping-nanogap-electrodes": {
+    "folder_path": "reviews/radiofrequency-trapping-nanogap-electrodes",
+    "section": "reviews",
+    "slug": "radiofrequency-trapping-nanogap-electrodes",
+    "summary": "Обзор физических принципов радиочастотного пленения, диэлектрофореза и псевдопотенциалов (ловушек Пауля) для локализации, управления и скрининга биологических объектов с использованием наногап-электродов.",
     "updated": "2026-12-27"
   },
   "reviews/rf-nanogap-bioparticles-trapping-review": {
