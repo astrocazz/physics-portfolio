@@ -9,6 +9,7 @@
 | [2-08-viscosity-of-air](./labs/2-08-viscosity-of-air/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его коэффициента динами... | [RU](./labs/2-08-viscosity-of-air/README.md) · [EN](./labs/2-08-viscosity-of-air/README.en.md) | 2026-12-27 |
 | [air-viscosity-capillary](./labs/air-viscosity-capillary/) | Определение коэффициента динамической вязкости воздуха методом истечения газа через тонкий капилляр. Требуется проверить примен... | [RU](./labs/air-viscosity-capillary/README.md) · [EN](./labs/air-viscosity-capillary/README.en.md) | 2026-12-26 |
 | [air-viscosity-capillary-2-08](./labs/air-viscosity-capillary-2-08/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его коэффициента динами... | [RU](./labs/air-viscosity-capillary-2-08/README.md) · [EN](./labs/air-viscosity-capillary-2-08/README.en.md) | 2026-12-27 |
+| [opredelenie-vyazkosti-vozduha-kapillyar](./labs/opredelenie-vyazkosti-vozduha-kapillyar/) | Проверка применимости закона ламинарного течения сжимаемого газа по капилляру (формулы Пуазейля) для воздуха и экспериментально... | [RU](./labs/opredelenie-vyazkosti-vozduha-kapillyar/README.md) · [EN](./labs/opredelenie-vyazkosti-vozduha-kapillyar/README.en.md) | 2026-12-28 |
 | [viscosity-of-air-capillary](./labs/viscosity-of-air-capillary/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение коэффициента динамическ... | [RU](./labs/viscosity-of-air-capillary/README.md) · [EN](./labs/viscosity-of-air-capillary/README.en.md) | 2026-12-27 |
 | [viscosity-of-air-poiseuille](./labs/viscosity-of-air-poiseuille/) | Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его динамической вязкос... | [RU](./labs/viscosity-of-air-poiseuille/README.md) · [EN](./labs/viscosity-of-air-poiseuille/README.en.md) | 2026-12-27 |
 
@@ -43,6 +44,13 @@
     "slug": "air-viscosity-capillary-2-08",
     "summary": "Проверка применимости закона ламинарного течения идеального газа по капилляру для воздуха и определение его коэффициента динамической вязкости при комнатной температуре.",
     "updated": "2026-12-27"
+  },
+  "labs/opredelenie-vyazkosti-vozduha-kapillyar": {
+    "folder_path": "labs/opredelenie-vyazkosti-vozduha-kapillyar",
+    "section": "labs",
+    "slug": "opredelenie-vyazkosti-vozduha-kapillyar",
+    "summary": "Проверка применимости закона ламинарного течения сжимаемого газа по капилляру (формулы Пуазейля) для воздуха и экспериментальное определение коэффициента динамической вязкости воздуха при комнатной температуре путем измерения зависимости избыточного давления в сосуде от времени.",
+    "updated": "2026-12-28"
   },
   "labs/viscosity-of-air-capillary": {
     "folder_path": "labs/viscosity-of-air-capillary",
